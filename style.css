@@ -1,0 +1,321 @@
+/*
+ * Global styles for the quinceañera invitation website.
+ * The palette uses pastel pinks and purples with touches of gold to convey a
+ * magical and elegant atmosphere. Typography mixes a flowing script with a
+ * clean sans–serif for readability.
+ */
+
+/* Reset some defaults */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  color: #4c2b5a;
+  background-color: #fffafc;
+  line-height: 1.6;
+}
+
+h1, h2 {
+  font-family: 'Great Vibes', cursive;
+  margin: 0 0 20px;
+  color: #4c2b5a;
+}
+
+h2 {
+  font-size: 2.5rem;
+}
+
+/* Buttons */
+.button {
+  display: inline-block;
+  background: #d8a5d8;
+  color: #4c2b5a;
+  padding: 12px 24px;
+  margin-top: 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.button:hover {
+  background: #f3c5f3;
+}
+
+.button.spotify {
+  background: #1db954;
+  color: #fff;
+}
+
+.button.spotify:hover {
+  background: #1ed760;
+}
+
+/* Hero section */
+.hero {
+  background-image: url('images/starry_bg.png');
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  color: #ffffff;
+  padding: 100px 20px 120px;
+  position: relative;
+  box-shadow: inset 0 -10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hero h1 {
+  font-size: 4rem;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.hero .date {
+  font-size: 1.4rem;
+  margin-top: 10px;
+  font-weight: 600;
+  color: #ffe5f9;
+}
+
+.countdown {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 20px 0;
+  color: #ffdede;
+}
+
+/* Calendar section */
+.calendar-section {
+  background-image: url('images/floral_pattern.png');
+  background-size: cover;
+  background-attachment: fixed;
+  text-align: center;
+  padding: 80px 20px;
+  color: #4c2b5a;
+}
+
+.calendar-section h2 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  color: #4c2b5a;
+}
+
+.calendar {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.calendar table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.calendar th,
+.calendar td {
+  padding: 8px 10px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.calendar th {
+  color: #3e1d44;
+  background-color: #f9e8f9;
+}
+
+.calendar td {
+  color: #3e1d44;
+  background-color: #fff;
+  border: 1px solid #f2d4f2;
+}
+
+.calendar td.empty {
+  background: none;
+  border: none;
+}
+
+.calendar td.highlight {
+  background-color: #f7cfe5;
+  color: #8b2b6e;
+  font-weight: 700;
+  border-radius: 50%;
+}
+
+/* Phrase section */
+.phrase-section {
+  padding: 60px 20px;
+  text-align: center;
+  background-image: url('images/glitter_swirl.png');
+  background-size: cover;
+  color: #4c2b5a;
+}
+
+.phrase-section blockquote {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5rem;
+  line-height: 1.3;
+  margin: 0 auto;
+  max-width: 800px;
+  color: #4c2b5a;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Gallery section */
+.gallery-section {
+  padding: 80px 20px;
+  background-color: #fffafc;
+  text-align: center;
+}
+
+.gallery-section h2 {
+  margin-bottom: 40px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.gallery img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Location section */
+.location-section {
+  padding: 80px 20px;
+  text-align: center;
+  background-image: url('images/floral_pattern.png');
+  background-size: cover;
+  background-position: center;
+  color: #4c2b5a;
+}
+
+.location-section p {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+/* Extra photo sections used as separators */
+.extra-photo {
+  text-align: center;
+  padding: 40px 0;
+  background-color: #fffafc;
+}
+
+.extra-photo img {
+  max-width: 300px;
+  width: 80%;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Dress code section */
+.dresscode-section {
+  padding: 60px 20px;
+  text-align: center;
+  background-image: url('images/glitter_swirl.png');
+  background-size: cover;
+  background-position: center;
+  color: #4c2b5a;
+}
+
+.dresscode-section p {
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin: 0;
+  background: rgba(255, 255, 255, 0.8);
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 15px;
+}
+
+/* Gifts section */
+.gift-section {
+  padding: 80px 20px;
+  text-align: center;
+  background-image: url('images/floral_pattern.png');
+  background-size: cover;
+  background-position: center;
+  color: #4c2b5a;
+}
+
+.gift-section p {
+  font-size: 1.4rem;
+  max-width: 600px;
+  margin: 0 auto 20px;
+  line-height: 1.6;
+}
+
+/* Playlist section */
+.playlist-section {
+  padding: 80px 20px;
+  text-align: center;
+  background-image: url('images/music_notes.png');
+  background-size: cover;
+  background-position: center;
+  color: #4c2b5a;
+}
+
+.playlist-section p {
+  font-size: 1.5rem;
+}
+
+.spotify-embed {
+  margin-top: 30px;
+  width: 100%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+.footer {
+  background-color: #4c2b5a;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 3rem;
+  }
+  .countdown {
+    font-size: 1.5rem;
+  }
+  .calendar-section h2,
+  .gallery-section h2,
+  .location-section h2,
+  .dresscode-section h2,
+  .gift-section h2,
+  .playlist-section h2 {
+    font-size: 2rem;
+  }
+  .playlist-section .spotify-embed iframe {
+    height: 300px;
+  }
+}
