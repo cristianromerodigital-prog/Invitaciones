@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invitación de XV</title>
+    <!-- Google Fonts for elegant typography -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Site styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Hero section with title and countdown -->
+    <header class="hero">
+      <h1>Mis XV</h1>
+      <p id="countdown" class="countdown"></p>
+      <p class="date">29 de Noviembre de 2025</p>
+    </header>
+
+    <!-- Calendar showing the month of November 2025 with the 29th highlighted -->
+    <section class="calendar-section">
+      <h2>Calendario</h2>
+      <div id="calendar" class="calendar"></div>
+    </section>
+
+    <!-- Representativa phrase -->
+    <section class="phrase-section">
+      <blockquote>
+        Una frase representativa de mi evento
+      </blockquote>
+    </section>
+
+    <!-- Gallery of decorative photos; these can be replaced with personal images -->
+    <section class="gallery-section">
+      <h2>Fotos</h2>
+      <div class="gallery">
+        <img src="images/floral_pattern.png" alt="Decoración floral" />
+        <img src="images/glitter_swirl.png" alt="Remolino de brillo" />
+        <img src="images/starry_bg.png" alt="Cielo estrellado" />
+      </div>
+    </section>
+
+    <!-- Location details with a button linking to Google Maps -->
+    <section class="location-section">
+      <h2>Lugar</h2>
+      <p>Salón de Fiestas Bella Vista</p>
+      <a
+        href="https://www.google.com/maps/search/?api=1&amp;query=Salon+de+Fiestas+Bella+Vista"
+        target="_blank"
+        class="button"
+        >Cómo llegar</a
+      >
+    </section>
+
+    <!-- Decorative photo following the location information -->
+    <section class="extra-photo">
+      <img src="images/dress_code.png" alt="Vestido de gala" />
+    </section>
+
+    <!-- Dress code section -->
+    <section class="dresscode-section">
+      <h2>Dress code</h2>
+      <p>Formal</p>
+    </section>
+
+    <!-- Gift registry section with link to external site -->
+    <section class="gift-section">
+      <h2>Regalos</h2>
+      <p>
+        Para hacerme un regalo puedes visitar este enlace
+      </p>
+      <a href="#" class="button">Hacer un regalo</a>
+    </section>
+
+    <!-- Decorative photo after gifts section -->
+    <section class="extra-photo">
+      <img src="images/gift_box.png" alt="Caja de regalo" />
+    </section>
+
+    <!-- Playlist section with Spotify link and embedded player -->
+    <section class="playlist-section">
+      <h2>Playlist de sugerencias</h2>
+      <p>Escucha la playlist que preparé para la fiesta</p>
+      <a
+        href="https://open.spotify.com/playlist/1knRvqPTRSH0UqOzBIWHJm"
+        target="_blank"
+        class="button spotify"
+        >Abrir en Spotify</a
+      >
+      <div class="spotify-embed">
+        <iframe
+          src="https://open.spotify.com/embed/playlist/1knRvqPTRSH0UqOzBIWHJm?utm_source=generator"
+          width="100%"
+          height="380"
+          frameborder="0"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- Footer with thank you message -->
+    <footer class="footer">
+      <p>¡Gracias por acompañarme en este día tan especial!</p>
+    </footer>
+
+    <!-- JavaScript powering the countdown and calendar -->
+    <script src="script.js"></script>
+  </body>
+</html>
